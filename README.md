@@ -16,3 +16,6 @@ Todo el catálogo vive en `js/products.js`:
 - `code`: código de la hoja de inventario (`PROD-XXX`), cuando exista.
 
 Sitio estático (HTML, CSS y JavaScript), sin dependencias ni paso de compilación.
+
+Al publicar cambios, sube el número `?v=` de `css/styles.css`, `js/products.js` y `js/app.js` en `index.html`
+para que los navegadores descarguen la versión nueva.
