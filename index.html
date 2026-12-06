@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Almacén Bonito de Andrea · Detalles, regalos y cosas bellas</title>
+  <meta name="description" content="Galletas navideñas, latas de regalo y aretes. Arma tu carrito y cotiza la disponibilidad por WhatsApp.">
+  <meta name="theme-color" content="#263A22">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Almacén Bonito de Andrea">
+  <meta property="og:description" content="Detalles, regalos y cosas bellas. Arma tu carrito y cotiza por WhatsApp.">
+  <meta property="og:image" content="https://montenegroc597-web.github.io/almacen-bonito-de-andrea/img/maletin-golden-danish-mapa-1.jpg">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Dancing+Script:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#catalogo">Saltar al catálogo</a>
+
+  <div class="topbar">Temporada de regalos 2026 · Arma tu carrito y cotiza por WhatsApp</div>
+
+  <header class="header">
+    <div class="wrap header__inner">
+      <a href="#inicio" class="header__logo" aria-label="Almacén Bonito de Andrea, inicio">
+        <img src="img/logo.jpg" alt="Almacén Bonito de Andrea — detalles, regalos, cosas bellas" width="1024" height="765">
+      </a>
+      <nav class="header__nav" aria-label="Secciones">
+        <a href="#navidad" class="header__link">Navidad</a>
+        <a href="#joyas" class="header__link">Joyería</a>
+        <button type="button" class="cart-btn" data-open-cart aria-label="Abrir carrito">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-btn__label">Carrito</span>
+          <span class="cart-btn__count" data-cart-count>0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="wrap hero">
+      <div class="hero__head">
+        <p class="script hero__kicker">Regalar bonito, desde siempre</p>
+        <h1 class="hero__title">Dos mundos, un mismo detalle</h1>
+      </div>
+      <div class="hero__panels">
+        <a class="panel panel--navidad" href="#navidad">
+          <img src="img/maletin-golden-danish-mapa-1.jpg" alt="Lata tipo maletín con galletas danesas junto a un árbol de Navidad" width="900" height="900">
+          <div class="panel__shade"></div>
+          <div class="panel__text">
+            <span class="pill pill--red">Navidad</span>
+            <h2>Galletas, latas y regalos de temporada</h2>
+            <p>Ver la colección navideña →</p>
+          </div>
+        </a>
+        <a class="panel panel--joyas" href="#joyas">
+          <img src="img/aretes-trenzados-brillo-1.jpg" alt="Aretes dorados trenzados sobre una piedra clara" width="675" height="900">
+          <div class="panel__shade"></div>
+          <div class="panel__text">
+            <span class="pill pill--gold">Joyería</span>
+            <h2>Aretes y aros para cada día</h2>
+            <p>Ver la colección de joyas →</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <ol class="wrap steps" aria-label="Cómo pedir">
+      <li><strong>1.</strong> Agrega lo que te guste</li>
+      <li><strong>2.</strong> Revisa tu carrito</li>
+      <li><strong>3.</strong> Cotiza disponibilidad por WhatsApp</li>
+    </ol>
+
+    <div id="catalogo" class="wrap filters" role="group" aria-label="Filtrar productos">
+      <button type="button" class="chip is-on" data-filter="todo" aria-pressed="true">Todo</button>
+      <button type="button" class="chip" data-filter="navidad" aria-pressed="false">Navidad · <span data-count="navidad"></span></button>
+      <button type="button" class="chip" data-filter="joyas" aria-pressed="false">Joyería · <span data-count="joyas"></span></button>
+    </div>
+
+    <section id="navidad" class="collection collection--navidad" data-section="navidad">
+      <div class="wrap">
+        <div class="collection__head">
+          <div>
+            <p class="script collection__kicker">Mesa de Navidad</p>
+            <h2 class="collection__title">Regalos que se comparten</h2>
+          </div>
+          <p class="collection__lead">Latas para guardar, cajas para compartir y detalles listos para dejar bajo el árbol.</p>
+        </div>
+        <div class="grid grid--wide" data-grid="navidad"></div>
+      </div>
+    </section>
+
+    <section id="joyas" class="collection collection--joyas" data-section="joyas">
+      <div class="wrap">
+        <div class="collection__head">
+          <div>
+            <p class="script collection__kicker">Joyería</p>
+            <h2 class="collection__title">Aretes que acompañan</h2>
+          </div>
+          <p class="collection__lead">Aros dorados, plateados y tricolor: livianos, fáciles de combinar y perfectos para regalar.</p>
+        </div>
+        <div class="grid grid--narrow" data-grid="joyas"></div>
+      </div>
+    </section>
+
+    <section class="wrap soon">
+      <p class="script">Muy pronto</p>
+      <h2>Más cosas bellas en camino</h2>
+      <p>Estamos sumando nuevos detalles y regalos al almacén. Escríbenos si buscas algo en especial.</p>
+    </section>
+
+    <section id="contacto" class="wrap contact">
+      <div class="contact__box">
+        <div class="contact__text">
+          <h2>¿Buscas algo en especial? Escríbenos</h2>
+          <p>Cuéntanos qué necesitas y te ayudamos a armar tu regalo.</p>
+        </div>
+        <a class="contact__btn" data-wa-general href="https://wa.me/573114966970" target="_blank" rel="noopener">WhatsApp 311 496 6970</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="script footer__name">Almacén Bonito de Andrea</div>
+    <div class="footer__tag">Detalles · Regalos · Cosas bellas</div>
+  </footer>
+
+  <!-- Barra flotante -->
+  <button type="button" class="floatbar" data-open-cart hidden>
+    <span class="floatbar__text"><span class="floatbar__pre">Tu carrito · </span><span data-cart-label>0 productos</span></span>
+    <span class="floatbar__cta">Cotizar disponibilidad</span>
+  </button>
+
+  <!-- Carrito -->
+  <div class="cart" data-cart hidden>
+    <button type="button" class="cart__backdrop" data-close-cart aria-label="Cerrar carrito" tabindex="-1"></button>
+    <aside class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="cart__head">
+        <div>
+          <h2 id="cart-title">Tu carrito</h2>
+          <p data-cart-label>0 productos</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-cart aria-label="Cerrar carrito">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="cart__empty" data-cart-empty>
+        <p class="script">Aún está vacío</p>
+        <p>Agrega los productos que te gusten y cotiza su disponibilidad en un solo mensaje.</p>
+        <button type="button" class="btn btn--olive" data-close-cart>Ver productos</button>
+      </div>
+
+      <div class="cart__list" data-cart-list></div>
+
+      <div class="cart__foot" data-cart-foot>
+        <div class="cart__total"><span>Total de referencia</span><strong data-cart-total>$0</strong></div>
+        <p class="cart__note" data-cart-consult hidden>Algunos productos tienen precio por confirmar.</p>
+        <p class="cart__note">Te llevamos a WhatsApp con tu lista lista para enviar. Andrea te confirma disponibilidad y valor final.</p>
+        <a class="wa-btn" data-wa-link href="https://wa.me/573114966970" target="_blank" rel="noopener">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2A8.5 8.5 0 1 1 20.5 11.5z"/></svg>
+          Cotizar disponibilidad
+        </a>
+        <button type="button" class="link-btn" data-clear-cart>Vaciar carrito</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
