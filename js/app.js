@@ -48,9 +48,20 @@
   var cardButtons = {};
 
   function buildCard(p) {
+    var current = 0;
     var mainImg = el('img', { src: IMG + p.imgs[0], alt: p.name, loading: 'lazy', decoding: 'async', width: 900, height: 900 });
-    var media = el('div', { class: 'card__media' }, [mainImg, el('span', { class: 'card__tag', text: p.tag })]);
-    if (p.soldOut) media.appendChild(el('div', { class: 'card__soldout', text: 'Agotado' }));
+    var zoomBtn = el('button', {
+      type: 'button', class: 'card__zoom', 'aria-label': 'Ver foto grande de ' + p.name,
+      onclick: function () { openLightbox(p, current); }
+    }, [mainImg]);
+    var hint = el('span', { class: 'card__zoom-hint', 'aria-hidden': 'true' });
+    hint.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg>';
+    var media = el('div', { class: 'card__media' }, [zoomBtn, el('span', { class: 'card__tag', text: p.tag }), hint]);
+    if (p.soldOut) {
+      var so = el('div', { class: 'card__soldout', text: 'Agotado' });
+      so.style.pointerEvents = 'none';
+      media.appendChild(so);
+    }
 
     var thumbs = null;
     if (p.imgs.length > 1) {
@@ -60,6 +71,7 @@
           type: 'button', class: 'thumb' + (i === 0 ? ' is-on' : ''),
           'aria-label': 'Ver foto ' + (i + 1) + ' de ' + p.name, 'aria-pressed': i === 0 ? 'true' : 'false',
           onclick: function () {
+            current = i;
             mainImg.src = IMG + src;
             $$('.thumb', thumbs).forEach(function (b, j) { b.classList.toggle('is-on', j === i); b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
           }
@@ -148,7 +160,60 @@
   }
   $$('[data-open-cart]').forEach(function (b) { b.addEventListener('click', openCart); });
   $$('[data-close-cart]').forEach(function (b) { b.addEventListener('click', closeCart); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !cartEl.hidden) closeCart(); });
+  /* ---------- Foto ampliada ---------- */
+  var lb = $('[data-lightbox]');
+  var lbImg = $('[data-lightbox-img]');
+  var lbPrev = $('[data-lightbox-prev]'), lbNext = $('[data-lightbox-next]');
+  var lbProduct = null, lbIndex = 0, lbFocus = null;
+
+  function showLightboxImage() {
+    var imgs = lbProduct.imgs;
+    lbImg.src = IMG + imgs[lbIndex];
+    lbImg.alt = lbProduct.name + (imgs.length > 1 ? ', foto ' + (lbIndex + 1) + ' de ' + imgs.length : '');
+    $('[data-lightbox-name]').textContent = lbProduct.name;
+    $('[data-lightbox-count]').textContent = imgs.length > 1 ? (lbIndex + 1) + ' / ' + imgs.length : '';
+    lbPrev.hidden = lbNext.hidden = imgs.length < 2;
+  }
+  function openLightbox(p, index) {
+    lbFocus = document.activeElement;
+    lbProduct = p; lbIndex = index || 0;
+    showLightboxImage();
+    lb.hidden = false;
+    document.body.classList.add('no-scroll');
+    $('.lightbox__close', lb).focus();
+  }
+  function closeLightbox() {
+    lb.hidden = true;
+    if (cartEl.hidden) document.body.classList.remove('no-scroll');
+    if (lbFocus && lbFocus.focus) lbFocus.focus();
+  }
+  function stepLightbox(d) {
+    if (!lbProduct || lbProduct.imgs.length < 2) return;
+    lbIndex = (lbIndex + d + lbProduct.imgs.length) % lbProduct.imgs.length;
+    showLightboxImage();
+  }
+  $$('[data-close-lightbox]').forEach(function (b) { b.addEventListener('click', closeLightbox); });
+  lbPrev.addEventListener('click', function () { stepLightbox(-1); });
+  lbNext.addEventListener('click', function () { stepLightbox(1); });
+  // Deslizar con el dedo para cambiar de foto
+  var touchX = null;
+  lbImg.addEventListener('touchstart', function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+  lbImg.addEventListener('touchend', function (e) {
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if (Math.abs(dx) > 40) stepLightbox(dx < 0 ? 1 : -1);
+    touchX = null;
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!lb.hidden) {
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowRight') stepLightbox(1);
+      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+      return;
+    }
+    if (e.key === 'Escape' && !cartEl.hidden) closeCart();
+  });
   $('[data-clear-cart]').addEventListener('click', function () { cart = {}; save(); renderCart(); updateCardButtons(); });
 
   function renderCart() {
