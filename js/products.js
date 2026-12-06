@@ -29,5 +29,24 @@ window.CATALOG = {
     { id: 'j6', tag: 'Plateado', name: 'Aros Plateados Estriados', desc: 'Aros gruesos con relieve estriado en tono plata. Un statement sencillo y moderno.', price: 50000, imgs: ['aros-plateados-estriados.jpg'] },
     { id: 'j7', tag: 'Dorado', name: 'Aros Grandes Trenzados', desc: 'Aros grandes con textura de cadena trenzada. Para looks que piden protagonismo.', price: 60000, imgs: ['aros-grandes-trenzados.jpg'] },
     { id: 'j8', tag: 'Tricolor', name: 'Aros Anchos Martillados', desc: 'Aros anchos con superficie facetada en tres tonos. Brillan desde cualquier ángulo.', price: 65000, imgs: ['aros-anchos-martillados.jpg'] }
+  ],
+  sacos: [
+    { id: 's1', tag: 'Talla única', name: 'Saco Patchwork Azul', desc: 'Saco tejido tipo patchwork en tonos azules y beige, con una flor grande en pedrería. Suave, cómodo y fácil de combinar.', price: 120000, imgs: ['saco-patchwork-azul.jpg'] },
+    { id: 's2', tag: 'Talla única', name: 'Saco Rosas Bordadas', desc: 'Saco color marfil con enredadera de rosas en tonos rosa y verde, y detalles de perlas en el pecho.', price: 120000, imgs: ['saco-rosas-bordadas.jpg'] }
+  ],
+  pijamas: [
+    { id: 'p1', tag: 'Manga larga', name: 'Pijama Mafalda', desc: 'Camisa de manga larga y pantalón con estampado de Mafalda y corazones, con ribete negro. Viene con coletero a juego.', price: 95000, imgs: ['pijama-mafalda.jpg'] },
+    { id: 'p2', tag: 'Manga larga', name: 'Pijama Mickey Mouse', desc: 'Camisa de manga larga y pantalón en tono crema con estampado de Mickey y ribete café.', price: 85000, imgs: ['pijama-mickey.jpg'] },
+    { id: 'p3', tag: 'Afelpada', name: 'Pijama Gato tipo Yeti', desc: 'Buzo afelpado gris con capota y cara de gato bordada. Abrigado y suavecito para las noches frías.', price: 100000, imgs: ['pijama-gato-yeti.jpg'] },
+    { id: 'p4', tag: 'Afelpada', name: 'Pijama Oso', desc: 'Conjunto afelpado: buzo con capota y carita de oso, mangas grises y pantalón gris a juego.', price: 90000, imgs: ['pijama-oso.jpg'] },
+    { id: 'p5', tag: 'Manga corta', name: 'Pijama Hello Kitty', desc: 'Camisa de manga corta y pantalón largo en tono crema con estampado de Hello Kitty y ribete rosado.', price: 70000, imgs: ['pijama-hello-kitty.jpg'] },
+    { id: 'p6', tag: 'Satinada', name: 'Pijama Snoopy Plateada', desc: 'Pijama satinada color plata: camisa de manga corta y pantalón largo con estampado de Snoopy.', price: 75000, imgs: ['pijama-snoopy-plateada.jpg'] },
+    { id: 'p7', tag: 'Afelpada', name: 'Pijama Snoopy Crema y Rosa', desc: 'Buzo afelpado color crema con Snoopy bordado y pantalón rosado con estampado de Snoopy.', price: 70000, imgs: ['pijama-snoopy-afelpada.jpg'] },
+    { id: 'p8', tag: 'Manga corta', name: 'Pijama Palmeras Rosa', desc: 'Camiseta rosada cuello en V y pantalón largo con estampado de palmeras. Fresca y cómoda.', price: 85000, imgs: ['pijama-palmeras-rosa.jpg'] },
+    { id: 'p9', tag: 'Manga corta', name: 'Pijama Globos Amarilla', desc: 'Camiseta amarilla cuello en V con un globo estampado y pantalón con globos aerostáticos.', price: 85000, imgs: ['pijama-globos-amarilla.jpg'] },
+    { id: 'p10', tag: 'Satín', name: 'Pijama Satín Rayas Rosa', desc: 'Pijama en satín a rayas rosa y blanco: camisa de manga corta con ribete negro y pantalón largo.', price: 95000, imgs: ['pijama-satin-rayas.jpg'] },
+    { id: 'p11', tag: 'Manga larga', name: 'Pijama Snoopy Gris', desc: 'Camiseta gris de manga larga con Snoopy y Woodstock, y pantalón blanco con estampado de Snoopy.', price: 100000, imgs: ['pijama-snoopy-gris.jpg'] },
+    { id: 'p12', tag: 'Manga corta', name: 'Pijama Tulipanes', desc: 'Camisa de manga corta y pantalón largo en tono crema con tulipanes rosados y ribete verde.', price: 70000, imgs: ['pijama-tulipanes.jpg'] },
+    { id: 'p13', tag: 'Satín', name: 'Pijama Satín Verde Azulado', desc: 'Pijama en satín verde azulado con rayas sutiles y ribete blanco: camisa de manga larga y pantalón.', price: 120000, imgs: ['pijama-satin-verde-azulado.jpg'] }
   ]
 };

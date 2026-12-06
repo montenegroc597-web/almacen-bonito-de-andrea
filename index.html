@@ -29,6 +29,7 @@
       <nav class="header__nav" aria-label="Secciones">
         <a href="#navidad" class="header__link">Navidad</a>
         <a href="#joyas" class="header__link">Joyería</a>
+        <a href="#ropa" class="header__link">Sacos y pijamas</a>
         <button type="button" class="cart-btn" data-open-cart aria-label="Abrir carrito">
           <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
           <span class="cart-btn__label">Carrito</span>
@@ -42,7 +43,7 @@
     <section id="inicio" class="wrap hero">
       <div class="hero__head">
         <p class="script hero__kicker">Regalar bonito, desde siempre</p>
-        <h1 class="hero__title">Dos mundos, un mismo detalle</h1>
+        <h1 class="hero__title">Un detalle para cada persona</h1>
       </div>
       <div class="hero__panels">
         <a class="panel panel--navidad" href="#navidad">
@@ -63,6 +64,15 @@
             <p>Ver la colección de joyas →</p>
           </div>
         </a>
+        <a class="panel panel--ropa" href="#ropa">
+          <img src="img/pijama-satin-verde-azulado.jpg" alt="Pijama de satín verde azulado junto a un árbol de Navidad" width="995" height="1100">
+          <div class="panel__shade"></div>
+          <div class="panel__text">
+            <span class="pill pill--clay">Sacos y pijamas</span>
+            <h2>Comodidad para regalar</h2>
+            <p>Ver sacos y pijamas →</p>
+          </div>
+        </a>
       </div>
     </section>
 
@@ -76,6 +86,7 @@
       <button type="button" class="chip is-on" data-filter="todo" aria-pressed="true">Todo</button>
       <button type="button" class="chip" data-filter="navidad" aria-pressed="false">Navidad · <span data-count="navidad"></span></button>
       <button type="button" class="chip" data-filter="joyas" aria-pressed="false">Joyería · <span data-count="joyas"></span></button>
+      <button type="button" class="chip" data-filter="ropa" aria-pressed="false">Sacos y pijamas · <span data-count="sacos pijamas"></span></button>
     </div>
 
     <section id="navidad" class="collection collection--navidad" data-section="navidad">
@@ -91,7 +102,7 @@
       </div>
     </section>
 
-    <section id="joyas" class="collection collection--joyas" data-section="joyas">
+    <section id="joyas" class="collection collection--joyas collection--compact" data-section="joyas">
       <div class="wrap">
         <div class="collection__head">
           <div>
@@ -101,6 +112,22 @@
           <p class="collection__lead">Aros dorados, plateados y tricolor: livianos, fáciles de combinar y perfectos para regalar.</p>
         </div>
         <div class="grid grid--narrow" data-grid="joyas"></div>
+      </div>
+    </section>
+
+    <section id="ropa" class="collection collection--ropa collection--compact" data-section="ropa">
+      <div class="wrap">
+        <div class="collection__head">
+          <div>
+            <p class="script collection__kicker">Sacos y pijamas</p>
+            <h2 class="collection__title">Abrigo y descanso</h2>
+          </div>
+          <p class="collection__lead">Sacos tejidos de talla única y pijamas para todos los gustos: afelpadas, de satín y con personajes. Pregunta por las tallas disponibles al cotizar.</p>
+        </div>
+        <h3 class="collection__sub">Sacos <span>· Talla única</span></h3>
+        <div class="grid grid--narrow" data-grid="sacos"></div>
+        <h3 class="collection__sub">Pijamas</h3>
+        <div class="grid grid--narrow" data-grid="pijamas"></div>
       </div>
     </section>
 

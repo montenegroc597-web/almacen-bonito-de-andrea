@@ -119,8 +119,9 @@
   Object.keys(CATALOG).forEach(function (sec) {
     var grid = $('[data-grid="' + sec + '"]');
     if (grid) CATALOG[sec].forEach(function (p) { grid.appendChild(buildCard(p)); });
-    var count = $('[data-count="' + sec + '"]');
-    if (count) count.textContent = CATALOG[sec].length;
+  });
+  $$('[data-count]').forEach(function (n) {
+    n.textContent = n.getAttribute('data-count').split(' ').reduce(function (t, k) { return t + (CATALOG[k] ? CATALOG[k].length : 0); }, 0);
   });
 
   /* ---------- Filtros ---------- */
@@ -132,7 +133,7 @@
     });
   });
   // Si alguien toca "Navidad" o "Joyería" estando filtrado, muestra todo de nuevo.
-  $$('a[href="#navidad"], a[href="#joyas"]').forEach(function (a) {
+  $$('a[href="#navidad"], a[href="#joyas"], a[href="#ropa"]').forEach(function (a) {
     a.addEventListener('click', function () {
       var target = $(a.getAttribute('href'));
       if (target && target.hidden) $('[data-filter="todo"]').click();

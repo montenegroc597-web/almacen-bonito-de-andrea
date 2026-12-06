@@ -1,6 +1,6 @@
 # Almacén Bonito de Andrea
 
-Catálogo web de Almacén Bonito de Andrea: galletas y regalos de Navidad, y joyería.
+Catálogo web de Almacén Bonito de Andrea: galletas y regalos de Navidad, joyería, sacos y pijamas.
 Los visitantes arman un carrito sin iniciar sesión y cotizan la disponibilidad por WhatsApp
 (+57 311 496 6970) con un mensaje que ya trae los productos elegidos.
 
