@@ -51,20 +51,24 @@ a { color: var(--olive); }
 .hero__head { text-align: center; padding: 8px 0 28px; }
 .hero__kicker { margin: 0; font-size: 34px; color: var(--clay); }
 .hero__title { margin-top: 4px; font-family: var(--display); font-weight: 900; font-size: clamp(36px, 6vw, 76px); line-height: 1.02; color: var(--olive); letter-spacing: -.01em; }
-.hero__panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.panel { position: relative; display: block; height: 460px; border-radius: 28px; overflow: hidden; text-decoration: none; background: var(--pine); }
+.hero__panels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.panel { position: relative; display: block; height: 420px; border-radius: 28px; overflow: hidden; text-decoration: none; background: var(--pine); }
 .panel img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s ease; }
 .panel--joyas img { object-position: center 40%; }
 .panel:hover img { transform: scale(1.06); }
 .panel__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,32,18,0) 35%, rgba(20,32,18,.88) 100%); }
 .panel--joyas .panel__shade { background: linear-gradient(180deg, rgba(60,45,20,0) 35%, rgba(60,45,20,.85) 100%); }
-.panel__text { position: absolute; left: 28px; right: 28px; bottom: 28px; color: var(--paper); }
-.panel__text h2 { margin: 12px 0 6px; font-family: var(--display); font-weight: 900; font-size: clamp(26px, 2.6vw, 38px); line-height: 1.05; }
-.panel__text p { margin: 0; font-size: 18px; opacity: .92; }
+.panel__text { position: absolute; left: 22px; right: 22px; bottom: 22px; color: var(--paper); }
+.panel__text h2 { margin: 12px 0 6px; font-family: var(--display); font-weight: 900; font-size: clamp(22px, 2vw, 30px); line-height: 1.08; }
+.panel__text p { margin: 0; font-size: 16px; font-weight: 500; opacity: .95; }
+.panel:hover .panel__text p { text-decoration: underline; text-underline-offset: 3px; }
+.panel:focus-visible { outline-offset: 4px; }
 .pill { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .pill--red { background: var(--red); color: var(--paper); }
 .pill--gold { background: var(--gold); color: #241B08; }
 .pill--clay { background: #E9B949; color: #3A1A0E; }
+.pill--cream { background: var(--paper); color: #3C3416; }
+.panel--relojes .panel__shade { background: linear-gradient(180deg, rgba(30,26,20,0) 30%, rgba(30,26,20,.92) 100%); }
 .panel--ropa .panel__shade { background: linear-gradient(180deg, rgba(60,25,14,0) 35%, rgba(60,25,14,.88) 100%); }
 
 /* Pasos y filtros */
@@ -239,9 +243,11 @@ a { color: var(--olive); }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
 /* ---------- Tablet ---------- */
-@media (max-width: 900px) {
-  .hero__panels { grid-template-columns: 1fr; }
+@media (max-width: 1100px) {
+  .hero__panels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .panel { height: 340px; }
+}
+@media (max-width: 900px) {
   .header__logo img { height: 96px; }
 }
 
@@ -256,9 +262,13 @@ a { color: var(--olive); }
   .hero__kicker { font-size: 26px; }
   .hero__head { padding-bottom: 20px; }
   .hero__panels { gap: 14px; }
-  .panel { height: 250px; border-radius: 22px; }
-  .panel__text { left: 20px; right: 20px; bottom: 20px; }
-  .panel__text p { font-size: 16px; }
+  .hero__panels { gap: 10px; }
+  .panel { height: 210px; border-radius: 18px; }
+  .panel__text { left: 12px; right: 12px; bottom: 12px; }
+  .panel__text h2 { margin: 8px 0 4px; font-size: 17px; line-height: 1.12; }
+  .panel__text p { font-size: 13px; }
+  .panel .pill { font-size: 10px; padding: 4px 9px; letter-spacing: .06em; }
+  .panel__shade, .panel--joyas .panel__shade, .panel--ropa .panel__shade, .panel--relojes .panel__shade { background: linear-gradient(180deg, rgba(20,18,12,0) 20%, rgba(20,18,12,.9) 100%); }
   .steps { flex-direction: column; align-items: center; gap: 4px; }
   .chip { padding: 10px 16px; font-size: 14px; }
   .collection { padding: 52px 0 60px; }
