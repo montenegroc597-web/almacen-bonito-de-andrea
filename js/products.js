@@ -48,5 +48,17 @@ window.CATALOG = {
     { id: 'p11', tag: 'Manga larga', name: 'Pijama Snoopy Gris', desc: 'Camiseta gris de manga larga con Snoopy y Woodstock, y pantalón blanco con estampado de Snoopy.', price: 100000, imgs: ['pijama-snoopy-gris.jpg'] },
     { id: 'p12', tag: 'Manga corta', name: 'Pijama Tulipanes', desc: 'Camisa de manga corta y pantalón largo en tono crema con tulipanes rosados y ribete verde.', price: 70000, imgs: ['pijama-tulipanes.jpg'] },
     { id: 'p13', tag: 'Satín', name: 'Pijama Satín Verde Azulado', desc: 'Pijama en satín verde azulado con rayas sutiles y ribete blanco: camisa de manga larga y pantalón.', price: 120000, imgs: ['pijama-satin-verde-azulado.jpg'] }
+  ],
+  camisetas: [
+    { id: 'c1', tag: 'Pedrería', name: 'Camiseta Hello Kitty Pedrería', desc: 'Camiseta gris de corte amplio con Hello Kitty en pedrería dorada y detalles de encaje. Brilla sin dejar de ser cómoda.', price: 70000, imgs: ['camiseta-hello-kitty-pedreria.jpg'] },
+    { id: 'c2', tag: 'Pedrería', name: 'Camiseta Rosada Bordada', desc: 'Camiseta rosada con letras bordadas en un parche de tul desflecado y aplicaciones de pedrería.', price: 75000, imgs: ['camiseta-rosada-bordada.jpg'] },
+    { id: 'c3', tag: 'Pedrería', name: 'Camiseta Negra Bordada', desc: 'Camiseta negra con letras bordadas en un parche desflecado, perlas y pedrería.', price: 75000, imgs: ['camiseta-negra-bordada.jpg'] }
+  ],
+  relojes: [
+    { id: 'w1', tag: 'Q&Q', name: 'Reloj Q&Q Rosé Esfera Azul', desc: 'Reloj en tono oro rosa con esfera azul cielo y pequeñas estrellas. Viene en su caja Q&Q, listo para regalar.', price: 90000, imgs: ['reloj-qq-rose-esfera-azul.jpg'] },
+    { id: 'w2', tag: 'Q&Q', name: 'Reloj Q&Q Bicolor Flores', desc: 'Correa plateada y oro rosa, esfera blanca con flores en relieve y números romanos. Viene en su caja Q&Q.', price: 90000, imgs: ['reloj-qq-bicolor-flores.jpg'] },
+    { id: 'w3', tag: 'Q&Q', name: 'Reloj Q&Q Octagonal Azul', desc: 'Caja octagonal plateada rodeada de cristales y esfera azul en dos tonos. Viene en su caja Q&Q.', price: 90000, imgs: ['reloj-qq-octagonal-azul.jpg'] },
+    { id: 'w4', tag: 'Q&Q', name: 'Reloj Q&Q Brazalete Rosé', desc: 'Reloj tipo brazalete en oro rosa con cristales alrededor de la esfera blanca. Delicado y elegante. Viene en su caja Q&Q.', price: 90000, imgs: ['reloj-qq-brazalete-rose.jpg'] },
+    { id: 'w5', tag: 'Q&Q', name: 'Reloj Q&Q Rectangular Dorado', desc: 'Caja rectangular dorada con cristales, esfera champaña con textura y números romanos. Viene en su caja Q&Q.', price: 90000, imgs: ['reloj-qq-rectangular-dorado.jpg'] }
   ]
 };

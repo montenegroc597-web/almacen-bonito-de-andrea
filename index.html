@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Dancing+Script:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261206c">
+  <link rel="stylesheet" href="css/styles.css?v=20261206d">
 </head>
 <body>
   <a class="skip" href="#catalogo">Saltar al catálogo</a>
@@ -29,7 +29,8 @@
       <nav class="header__nav" aria-label="Secciones">
         <a href="#navidad" class="header__link">Navidad</a>
         <a href="#joyas" class="header__link">Joyería</a>
-        <a href="#ropa" class="header__link">Sacos y pijamas</a>
+        <a href="#relojes" class="header__link">Relojes</a>
+        <a href="#ropa" class="header__link">Ropa</a>
         <button type="button" class="cart-btn" data-open-cart aria-label="Abrir carrito">
           <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
           <span class="cart-btn__label">Carrito</span>
@@ -68,9 +69,9 @@
           <img src="img/pijama-satin-verde-azulado.jpg" alt="Pijama de satín verde azulado junto a un árbol de Navidad" width="995" height="1100">
           <div class="panel__shade"></div>
           <div class="panel__text">
-            <span class="pill pill--clay">Sacos y pijamas</span>
+            <span class="pill pill--clay">Ropa</span>
             <h2>Comodidad para regalar</h2>
-            <p>Ver sacos y pijamas →</p>
+            <p>Ver sacos, pijamas y camisetas →</p>
           </div>
         </a>
       </div>
@@ -86,7 +87,8 @@
       <button type="button" class="chip is-on" data-filter="todo" aria-pressed="true">Todo</button>
       <button type="button" class="chip" data-filter="navidad" aria-pressed="false">Navidad · <span data-count="navidad"></span></button>
       <button type="button" class="chip" data-filter="joyas" aria-pressed="false">Joyería · <span data-count="joyas"></span></button>
-      <button type="button" class="chip" data-filter="ropa" aria-pressed="false">Sacos y pijamas · <span data-count="sacos pijamas"></span></button>
+      <button type="button" class="chip" data-filter="relojes" aria-pressed="false">Relojes · <span data-count="relojes"></span></button>
+      <button type="button" class="chip" data-filter="ropa" aria-pressed="false">Ropa · <span data-count="sacos pijamas camisetas"></span></button>
     </div>
 
     <section id="navidad" class="collection collection--navidad" data-section="navidad">
@@ -115,19 +117,34 @@
       </div>
     </section>
 
+    <section id="relojes" class="collection collection--joyas collection--relojes collection--compact" data-section="relojes">
+      <div class="wrap">
+        <div class="collection__head">
+          <div>
+            <p class="script collection__kicker">Relojes</p>
+            <h2 class="collection__title">Un regalo que se usa todos los días</h2>
+          </div>
+          <p class="collection__lead">Relojes Q&amp;Q de Citizen en dorado, plateado y oro rosa. Cada uno viene en su caja, listo para regalar.</p>
+        </div>
+        <div class="grid grid--narrow" data-grid="relojes"></div>
+      </div>
+    </section>
+
     <section id="ropa" class="collection collection--ropa collection--compact" data-section="ropa">
       <div class="wrap">
         <div class="collection__head">
           <div>
-            <p class="script collection__kicker">Sacos y pijamas</p>
+            <p class="script collection__kicker">Ropa</p>
             <h2 class="collection__title">Abrigo y descanso</h2>
           </div>
-          <p class="collection__lead">Sacos tejidos de talla única y pijamas para todos los gustos: afelpadas, de satín y con personajes. Pregunta por las tallas disponibles al cotizar.</p>
+          <p class="collection__lead">Sacos tejidos de talla única, pijamas para todos los gustos y camisetas con pedrería. Pregunta por las tallas disponibles al cotizar.</p>
         </div>
         <h3 class="collection__sub">Sacos <span>· Talla única</span></h3>
         <div class="grid grid--narrow" data-grid="sacos"></div>
         <h3 class="collection__sub">Pijamas</h3>
         <div class="grid grid--narrow" data-grid="pijamas"></div>
+        <h3 class="collection__sub">Camisetas</h3>
+        <div class="grid grid--narrow" data-grid="camisetas"></div>
       </div>
     </section>
 
@@ -217,7 +234,7 @@
 
   <div class="toast" data-toast role="status" aria-live="polite"></div>
 
-  <script src="js/products.js?v=20261206c"></script>
-  <script src="js/app.js?v=20261206c"></script>
+  <script src="js/products.js?v=20261206d"></script>
+  <script src="js/app.js?v=20261206d"></script>
 </body>
 </html>

@@ -80,6 +80,8 @@ a { color: var(--olive); }
 .collection[hidden] { display: none; }
 .collection--navidad { background: var(--pine); }
 .collection--joyas { background: var(--sand); }
+.collection--relojes { background: #FBF4E6; border-top: 1px solid #E6D9BD; }
+.collection--relojes.collection--compact .card__media { aspect-ratio: 1 / 1; }
 .collection--ropa { background: #6B3322; }
 .collection--ropa .collection__kicker { color: #E9B949; }
 .collection--ropa .collection__title { color: var(--paper); }

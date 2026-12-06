@@ -133,7 +133,7 @@
     });
   });
   // Si alguien toca "Navidad" o "Joyería" estando filtrado, muestra todo de nuevo.
-  $$('a[href="#navidad"], a[href="#joyas"], a[href="#ropa"]').forEach(function (a) {
+  $$('a[href="#navidad"], a[href="#joyas"], a[href="#relojes"], a[href="#ropa"]').forEach(function (a) {
     a.addEventListener('click', function () {
       var target = $(a.getAttribute('href'));
       if (target && target.hidden) $('[data-filter="todo"]').click();
